@@ -1,9 +1,10 @@
 
+
 const changeButton = document.getElementById("changeButton");
 const status = document.getElementById("status");
 
 changeButton.addEventListener("click", function() {
-    status.textContent = "Welcome! JavaScript is working successfully.";
+    status.textContent = "Thank you for visiting my ICT practical project!";
 });
 
 const addButton = document.getElementById("addButton");
@@ -15,5 +16,6 @@ addButton.addEventListener("click", function() {
     const total = first + second;
 
     document.getElementById("total").textContent =
-        "Total Marks: " + total;
+        "Your Total Marks: " + total;
 });
+
